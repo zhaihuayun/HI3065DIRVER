@@ -7,10 +7,10 @@
 #include "ctrl_defines.h"
 #include "my_constdefs.h"
 
-unsigned int gv_eprom_div_addr  = 0;
-unsigned int gv_eprom_read_addr = 0;
-unsigned int fanEpromDataReady  = MTR_CLR;
-EpromInfo    eprom_info;
+unsigned int  gv_eprom_div_addr  = 0;
+unsigned int  gv_eprom_read_addr = 0;
+unsigned char fanEpromDataReady  = MTR_CLR;
+EpromInfo     eprom_info;
 
 void MtrCtrl_E2OffsetVal_Set(unsigned short offset)
 {

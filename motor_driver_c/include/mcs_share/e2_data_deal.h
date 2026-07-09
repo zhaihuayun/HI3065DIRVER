@@ -16,7 +16,7 @@ typedef struct {
 
 extern unsigned int  gv_eprom_div_addr;
 extern unsigned int  gv_eprom_read_addr;
-extern unsigned int  fanEpromDataReady;
+extern unsigned char fanEpromDataReady;   /* matches mcp_interface.h */
 extern EpromInfo     eprom_info;
 
 void          MtrCtrl_E2OffsetVal_Set(unsigned short offset);
